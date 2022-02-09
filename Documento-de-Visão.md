@@ -277,6 +277,6 @@ O sistema deve garantir que os projetos sejam acessados adequadamente de acordo 
 | 22/03/2021 | Adrianne | Primeira versão do documento, tópicos 1 a 4 |
 | 24/03/2021 | Adrianne e Lucas | Tópicos 5 a 7.6 |
 | 07/09/2021 | Lucas | Revisão |
-| 07/09/2021 | Adrianne | Tranferência pra wiki e ajustes de escrita |
+| 07/09/2021 | Adrianne | Transferência pra wiki e ajustes de escrita |
 
 
