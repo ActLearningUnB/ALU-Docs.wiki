@@ -24,3 +24,8 @@ O comparativo foi realizado entre 4 ferramentas selecionadas, são elas: Moodle,
 | Registro de frequência | | 
 | Avaliação por feedback por parte do aluno e do professor quanto às atividades | |
 
+## Histórico de versão
+| Data | Alteração |
+| --------- | ---------- |
+| 01/02/2022 | Versão 1 |
+| 08/02/2022 | Versão 2 e revisão |
