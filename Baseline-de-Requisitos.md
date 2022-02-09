@@ -45,4 +45,4 @@ Após o resultado de cada atividade de elicitação de requisitos foi feita a ju
 | --------- | ---------- | ---------- |
 | 12/01/2021 | Adrianne | Primeira versão do documento |
 | 17/01/2021 | Adrianne e Lucas | Revisão do documento |
-| 08/02/2022 | Lucas | Terceira versão - Tranferência pra wiki e ajustes finos |
+| 08/02/2022 | Lucas | Terceira versão - Transferência pra wiki e ajustes finos |
