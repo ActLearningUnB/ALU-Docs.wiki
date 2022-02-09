@@ -29,4 +29,4 @@ O comparativo foi realizado entre 4 ferramentas selecionadas, são elas: Moodle,
 | --------- | ---------- | ---------- |
 | 05/12/2020 | Adrianne | Primeira versão do documento |
 | 07/09/2021 | Adrianne e Lucas | Segunda versão - Revisão do documento |
-| 08/02/2022 | Lucas | Terceira versão - Tranferência pra wiki e ajustes finos |
+| 08/02/2022 | Lucas | Terceira versão - Transferência pra wiki e ajustes finos |
