@@ -27,5 +27,6 @@ O comparativo foi realizado entre 4 ferramentas selecionadas, são elas: Moodle,
 ## Histórico de versão
 | Data | Autor | Alteração |
 | --------- | ---------- | ---------- |
-| 01/02/2022 | Adrianne e Lucas | Versão 1 |
-| 08/02/2022 | Adrianne e Lucas | Versão 2 e revisão |
+| 05/12/2020 | Adrianne | Primeira versão do documento |
+| 07/09/2021 | Adrianne e Lucas | Segunda versão - Revisão do documento |
+| 08/02/2022 | Lucas | Terceira versão - Tranferência pra wiki e ajustes finos |
