@@ -1,5 +1,3 @@
-# Documento de Visão 
-
 ## Índice
 
 1. [Introdução](#1-introdu%C3%A7%C3%A3o)
