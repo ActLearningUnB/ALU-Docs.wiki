@@ -54,8 +54,15 @@ Camada responsável pela recepção e interpretação das requisições realizan
 #### 4.3. Diagrama de Casos de Uso
 
 ### 5. Visão Lógica
-  #### 5.1. Visão Geral
-  #### 5.1.2. Diagrama de Pacotes
+#### 5.1. Visão Geral
+
+#### 5.1.2. Diagrama de Pacotes
+
+A seguir é expressa a estruturação básica representativa dos pacotes presentes na plataforma ALUnB. Nela são apresentados dois grandes pacotes, representando, respectivamente o frontend e o backend do projeto. Para o backend, seguindo o padrão proposto, com Models, Views (sendo intermediadas por serializers na comunicação com as models) e Templates (representadas pelo pacote urls do pacote API). E para o frontend, foram criados os pacotes Scenes, onde serão colocadas as telas da aplicação; Services, que serão responsáveis por gerenciar os endpoints utilizados; Imgs, onde serão armazenadas as imagens da plataforma; Globals, onde serão criados arquivos gerais, como estilos utilizados vários componentes e cenas diferentes; e Components, onde serão colocados os componentes reutilizados pelas cenas.
+
+A figura a seguir mostra a estrutura de pacotes do sistema:
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDePacotes.png)
 
 ### 6. Desempenho
 
