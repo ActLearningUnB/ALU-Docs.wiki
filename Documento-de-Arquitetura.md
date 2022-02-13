@@ -54,9 +54,10 @@ Camada responsável pela recepção e interpretação das requisições realizan
 #### 4.3. Diagrama de Casos de Uso
 
 ### 5. Visão Lógica
-#### 5.1. Visão Geral
 
-#### 5.1.2. Diagrama de Pacotes
+A visão lógica pode ser considerada abstração ou simplificação dos modelos criados, ressaltando característcas importantes do projeto. É utilizado para fornecer uma base para compreender a estrutura e a organização do sistema. No subtópico seguinte será apresentado o diagrama de pacotes.
+
+#### 5.1. Diagrama de Pacotes
 
 A seguir é expressa a estruturação básica representativa dos pacotes presentes na plataforma ALUnB. Nela são apresentados dois grandes pacotes, representando, respectivamente o frontend e o backend do projeto. Para o backend, seguindo o padrão proposto, com Models, Views (sendo intermediadas por serializers na comunicação com as models) e Templates (representadas pelo pacote urls do pacote API). E para o frontend, foram criados os pacotes Scenes, onde serão colocadas as telas da aplicação; Services, que serão responsáveis por gerenciar os endpoints utilizados; Imgs, onde serão armazenadas as imagens da plataforma; Globals, onde serão criados arquivos gerais, como estilos utilizados vários componentes e cenas diferentes; e Components, onde serão colocados os componentes reutilizados pelas cenas.
 
@@ -64,7 +65,43 @@ A figura a seguir mostra a estrutura de pacotes do sistema:
 
 ![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDePacotes.png)
 
-### 6. Desempenho
 
+### 6. Visão do Processo
 
-### 7. Qualidade
+A visão de processo tem por objetivo explicitar de forma simplificada a interação dos atores do sistema com os processos disponíveis na aplicação. Nos subtópicos seguintes serão apresentados os diagramas de sequência e atividades.
+
+#### 6.1. Diagrama de Sequência
+
+O diagrama de sequência tem por objetivo exibir os ciclos de vida dentro da execução de uma parte específica do software e a maneira sequencial com a qual interagem os objetos, distribuídos no que chama-se em linhas de vida. A seguir estão presentes os diagramas com os atores do sistema:
+
+- Diagrama de sequência do Professor: 
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDeSequenciaProfessor.png)
+
+- Diagrama de sequência do Aluno: 
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDeSequenciaAluno.png)
+
+- Diagrama de sequência do Usuário Externo: 
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDeSequenciaExterno.png)
+
+#### 6.2. Diagrama de Atividades
+
+O diagrama de atividades, diferente do diagrama de sequência, tem por objetivo explicitar a parte comportamental da aplicação, ou seja, demostrar os fluxos entre os objetos, exibindo os processos de negócio e o fluxo de trabalho.
+
+- Diagrama de atividades do Professor: 
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagrama%20de%20atividades/diagrama_de_atividades_professor.png)
+
+- Diagrama de atividades do Aluno: 
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagrama%20de%20atividades/diagrama_de_atividades_aluno.png)
+
+- Diagrama de atividades do Usuário Externo: 
+
+![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagrama%20de%20atividades/diagrama_de_atividades_externo.png)
+
+### 7. Desempenho
+
+### 8. Qualidade
