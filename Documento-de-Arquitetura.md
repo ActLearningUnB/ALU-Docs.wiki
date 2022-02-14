@@ -231,6 +231,7 @@ Essa funcionalidade permite ao aluno visualizar o feedback recebido sobre as ent
 ##### 4.2.1.49. UC49- Visualizar contribuição
 
 Essa funcionalidade permite ao professor visualizar a contribuição dos alunos nas entregas da turma.
+
 ### 5. Visão Lógica
 
 A visão lógica pode ser considerada abstração ou simplificação dos modelos criados, ressaltando característcas importantes do projeto. É utilizado para fornecer uma base para compreender a estrutura e a organização do sistema. No subtópico seguinte será apresentado o diagrama de pacotes.
@@ -283,3 +284,9 @@ O diagrama de atividades, diferente do diagrama de sequência, tem por objetivo 
 ### 7. Desempenho
 
 ### 8. Qualidade
+
+## Histórico de versão
+| Data | Autor | Alteração |
+| --------- | ---------- | ---------- |
+| 09/02/2022 | Adrianne | Primeira versão do documento, tópico 1 |
+| 13/02/2022 | Adrianne e Lucas | Tópicos 2,3 e primeira versão do 4 e do 5 |
