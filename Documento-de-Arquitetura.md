@@ -283,10 +283,13 @@ O diagrama de atividades, diferente do diagrama de sequência, tem por objetivo 
 
 ### 7. Desempenho
 
+A plataforma deve garantir acessos simultâneos sem perda de desempenho, visto que inúmeras turmas estarão executando os seus projetos ao mesmo tempo. Nesse sentido o desempenho também dependerá da velocidade da internet do usuário, assim como da capacidade de processamento do aparelho que estiver utilizando o sistema através do navegador.
 ### 8. Qualidade
+
+A plataforma AlUnB deve ser compatível com os principais navegadores, chrome, firefox e explorer e sua interface de usuário deve ser projetada para que seja autoexplicativa, dispensando treinamento para utilização do sistema.
 
 ## Histórico de versão
 | Data | Autor | Alteração |
 | --------- | ---------- | ---------- |
 | 09/02/2022 | Adrianne | Primeira versão do documento, tópico 1 |
-| 13/02/2022 | Adrianne e Lucas | Tópicos 2,3 e primeira versão do 4 e do 5 |
+| 13/02/2022 | Adrianne e Lucas | Tópicos 2, 3,5, 6, 7, 8 e primeira versão do 4 |
