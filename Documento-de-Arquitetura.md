@@ -86,152 +86,483 @@ Atores que única e exclusivamente visualiza e avaliar projetos desenvolvidos na
 
 ##### 4.2.1.1. UC01 - Inscrever em turma
 
-Essa funcionalidade permite ao aluno ter acesso às entregas e conteúdos das suas turmas.
+| | |
+| -- | -- |
+| Descrição | Usuário se inscreve na turma. |
+| Atores | Aluno |
+| Pré-condições | Usuário deve estar logado na plataforma |
+| Pós-condições | Usuário deve ter acesso às funcionalidades relativas à turma inscrita |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário vai na aba "Turmas" <br> 5. Usuário pesquisa pela turma desejada <br> 6. Usuário seleciona "Inscrever" 7. Usuário digita a senha |
+| Fluxo de exceção | |
+
 ##### 4.2.1.2. UC02 - Cadastrar senha da turma
 
-Essa funcionalidade permite ao professor cadastrar uma senha a ser usada na inscrição dos alunos na disciplina.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastra senha da turma. |
+| Atores | Professor |
+| Pré-condições | Usuário deve estar logado na plataforma |
+| Pós-condições | Turma deve ter senha cadastrada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário vai na aba "Turmas" <br> 5. Usuário pesquisa pela turma desejada <br> 6. Usuário seleciona "configurações" <br> 7. Usuário deve adicionar senha <br> 8. Usuário deve clicar em "salvar" |
+| Fluxo de exceção | |
 ##### 4.2.1.3. UC03 - Editar senha da turma
 
-Essa funcionalidade permite ao professor editar a senha adicionada à inscrição na turma.
+| | |
+| -- | -- |
+| Descrição | Usuário editar senha da turma. |
+| Atores | Professor |
+| Pré-condições | Usuário deve estar logado na plataforma |
+| Pós-condições | Turma deve ter senha modificada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário vai na aba "Turmas" <br> 5. Usuário pesquisa pela turma desejada <br> 6. Usuário seleciona "configurações" <br> 7. Usuário deve editar campo de senha <br> 8. Usuário deve clicar em "salvar" |
+| Fluxo de exceção | |
+
 ##### 4.2.1.4. UC04 - Apagar senha da turma
 
-Essa funcionalidade permite ao professor apagar a senha da turma e deixá-la sem nenhuma senha associada.
+| | |
+| -- | -- |
+| Descrição | Usuário apagar senha da turma. |
+| Atores | Professor |
+| Pré-condições | Usuário deve estar logado na plataforma |
+| Pós-condições | Turma deve ter senha apagada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário vai na aba "Turmas" <br> 5. Usuário pesquisa pela turma desejada <br> 6. Usuário seleciona "configurações" <br> 7. Usuário deve clicar em "Apagar senha" |
+| Fluxo de exceção | |
 ##### 4.2.1.5 .UC05 - Login
 
-Essa funcionalidade permite aos usuários Professor e Aluno terem acesso à área exclusiva conforme os seus perfis.
+| | |
+| -- | -- |
+| Descrição | Usuário realiza login na plataforma. |
+| Atores | Professor e aluno |
+| Pré-condições | Usuário deve possuir login na plataforma |
+| Pós-condições | Usuário deve ter acesso às funcionalidades conforme o seu perfil na plataforma. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" |
+| Fluxo de exceção | |
 ##### 4.2.1.6. UC06 - Bloquear usuário
 
-Essa funcionalidade permite ao administrador gerenciar aos usuários do sistema bloqueando o acesso dos mesmos.
+| | |
+| -- | -- |
+| Descrição | Usuário realiza bloqueio de outro usuário na plataforma. |
+| Atores | Administrador |
+| Pré-condições | 1. Usuário deve realizar login na plataforma <br> 2. Usuário deve possuir exclusivamente perfil de administrador |
+| Pós-condições | Usuário bloqueado não deve conseguir mais realizar nenhum login na plataforma |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de usuários <br> 5. Usuário deve pesquisar usuário a ser bloqueado <br> 6. Usuário deve clicar em "bloquear"  |
+| Fluxo de exceção | |
 ##### 4.2.1.7. UC07 - Visualizar usuários
 
-Essa funcionalidade permite ao administrador visualizar os usuários do sistema.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza usuários da plataforma. |
+| Atores | Administrador |
+| Pré-condições | 1. Usuário deve realizar login na plataforma <br> 2. Usuário deve possuir exclusivamente perfil de administrador |
+| Pós-condições | Devem ser mostrados todos os usuários do sistema |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de usuários  |
+| Fluxo de exceção | |
 ##### 4.2.1.8. UC08 - Cadastrar Disciplina
 
-Essa funcionalidade permite ao professor cadastrar a sua disciplina.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastra disciplina na plataforma. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Disciplina deve estar disponível pra pesquisa. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de Disciplinas <br> 5. Usuário deve clicar em "Nova"  |
+| Fluxo de exceção | |
 ##### 4.2.1.9. UC09 - Editar Disciplina
 
-Essa funcionalidade permite ao professor editar as disciplinas cadastradas por ele. 
+| | |
+| -- | -- |
+| Descrição | Usuário editar disciplina na plataforma. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Disciplina deve possuir os novos dados. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de Disciplinas <br> 5. Usuário deve clicar em "Editar" <br> 6. Usuário deve modificar as informações <br> 7. Usuário deve clicar em "salvar"  |
+| Fluxo de exceção | |
 ##### 4.2.1.10. UC10 - Apagar Disciplina
 
-Essa funcionalidade permite ao professor apagar uma disciplina que não possua nenhum objeto de entrega associado.
+| | |
+| -- | -- |
+| Descrição | Usuário apagar disciplina na plataforma. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Disciplina deve deixar de existe |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de Disciplinas <br> 5. Usuário deve clicar em "apagar" |
+| Fluxo de exceção | |
 ##### 4.2.1.11. UC11 - Visualizar Disciplinas
 
-Essa funcionalidade permite ao professor visualizar as suas disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza disciplinas na plataforma. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Usuário deve visualizar as disciplinas cadastradas por ele |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> |
+| Fluxo de exceção | |
 ##### 4.2.1.12. UC12 - Não tem
 
 ***VERIFICAAAR***
 ##### 4.2.1.13. UC13 - Cadastrar módulo
 
-Essa funcionalidade permite ao professor realizar o cadastro dos módulos associados às suas disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastra módulos em disciplinas. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | O novo módulo deve ficar disponível nas turmas da disciplina em que foi cadastrado |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve clicar em "entrar" na disciplina escolhida <br> 6. Usuário deve ir em "configurações" <br> 7. Usuário deve clicar em "módulos" <br> 8. Usuário deve clicar em "Novo" <br> 9. Usuário deve adicionar as informações e clicar em "salvar" |
+| Fluxo de exceção | |
 ##### 4.2.1.14. UC14 - Editar módulo
 
-Essa funcionalidade permite ao professor editar os módulos associados às suas disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário edita um módulo. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | O módulo deve possuir os novos dados. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve clicar em "entrar" na disciplina escolhida <br> 6. Usuário deve ir em "configurações" <br> 7. Usuário deve clicar em "módulos" <br> 8. Usuário deve clicar em "Editar" <br> 9. Usuário deve modificar as informações e clicar em "salvar" |
+| Fluxo de exceção | |
 ##### 4.2.1.15. UC15 - Apagar módulo
 
-Essa funcionalidade permite ao professor apagar os módulos associados às suas disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário apaga um módulo. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Módulo não deve mais existir |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve clicar em "entrar" na disciplina escolhida <br> 6. Usuário deve ir em "configurações" <br> 7. Usuário deve clicar em "módulos" <br> 8. Usuário deve clicar em "Apagar" |
+| Fluxo de exceção | |
 ##### 4.2.1.16. UC16 - Visualizar módulos
 
-Essa funcionalidade permite ao professor e aluno visualizarem os módulos associados às suas disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza módulos da sua disciplina. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Usuário deve visualizar os módulos da disciplina  |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve clicar em "entrar" na disciplina escolhida <br> 6. Usuário deve ir em "configurações" <br> 7. Usuário deve clicar em "módulos" |
+| Fluxo de exceção | |
 ##### 4.2.1.17. UC17 - Pesquisar disciplinas
 
-Essa funcionalidade permite ao professor pesquisar dentre às suas disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário pesquisa por disciplina. |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Usuário deve visualizar disciplina pesquisada. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve preencher campo com nome da disciplina e clicar em "pesquisar" |
+| Fluxo de exceção | |
 ##### 4.2.1.18. UC18 - Pesquisar módulos
 
-Essa funcionalidade permite ao professor e ao aluno pesquisarem por módulos das suas turmas e/ou disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário pesquisa por módulo de uma turma. |
+| Atores | Professor e aluno |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Usuário deve visualizar o módulo pesquisado. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Turmas" <br> 5. Usuário deve preencher campo com nome da Turma e clicar em "pesquisar" <br> 6. Usuário deve clicar em "módulos" <br> 7. Usuário deve preencher campo de pesquisa e clicar em "pesquisar"  |
+| Fluxo de exceção | |
 ##### 4.2.1.19. UC19 - Pesquisar turmas
 
-Essa funcionalidade permite ao professor e ao aluno pesquisarem por suas turmas.
+| | |
+| -- | -- |
+| Descrição | Usuário pesquisa uma turma. |
+| Atores | Professor e aluno |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Usuário deve visualizar a turma pesquisada. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Turmas" <br> 5. Usuário deve preencher campo com nome da Turma e clicar em "pesquisar" <br> 6. Usuário deve clicar em "módulos" <br> 7. Usuário deve preencher campo de pesquisa e clicar em "pesquisar"  |
+| Fluxo de exceção | |
 ##### 4.2.1.20. UC20 - Cadastrar Projeto
 
-Essa funcionalidade permite ao professor cadastrar projetos nas suas turmas.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastrar projetos |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Projeto deve estar disponível na plataforma. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Turmas" <br> 5. Usuário deve preencher campo com nome da Turma e clicar em "pesquisar" <br> 6. Usuário deve entrar na turma e clicar em projetos <br> 7. Usuário deve clicar em "Novo"  |
+| Fluxo de exceção | |
 ##### 4.2.1.21. UC21 - Editar projeto
 
-Essa funcionalidade permite ao professor editar projetos nas suas turmas.
+| | |
+| -- | -- |
+| Descrição | Usuário editar um projeto |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Projeto deve possuir novos dados. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Turmas" <br> 5. Usuário deve preencher campo com nome da Turma e clicar em "pesquisar" <br> 6. Usuário deve entrar na turma e clicar em projetos <br> 7. Usuário deve clicar em "Editar" <br> 8. Usuário deve inserir as novas informações e clicar em "salvar"  |
+| Fluxo de exceção | |
 ##### 4.2.1.22. UC22 - Apagar projeto
 
-Essa funcionalidade permite ao professor apagar projetos nas suas turmas.
+| | |
+| -- | -- |
+| Descrição | Usuário apagar um projeto |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login na plataforma |
+| Pós-condições | Projeto não deve mais existir |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Turmas" <br> 5. Usuário deve preencher campo com nome da Turma e clicar em "pesquisar" <br> 6. Usuário deve entrar na turma e clicar em projetos <br> 7. Usuário deve clicar em "Apagar" |
+| Fluxo de exceção | UC23 - Verificar projeto |
 ##### 4.2.1.23. UC23 - Verificar projeto
 
-Essa funcionalidade obriga ao sistema que verifique se o projeto possui alguma entrega associada que não permita a sua deleção.
+| | |
+| -- | -- |
+| Descrição | Sistema verifica um projeto |
+| Atores | Sistema |
+| Pré-condições | 1. Usuário deve solicitar deleção de um projeto |
+| Pós-condições | Projeto só será apagado se não tiver nenhuma informação inserida |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Turmas" <br> 5. Usuário deve preencher campo com nome da Turma e clicar em "pesquisar" <br> 6. Usuário deve entrar na turma e clicar em projetos <br> 7. Usuário deve clicar em "Apagar" <br> 8. Sistema verifica se projeto possui alguma entrega associada |
+| Fluxo de exceção | |
 ##### 4.2.1.24. UC24 - Visualizar projetos
 
-Essa funcionalidade permite ao professor, aluno e usuário externo visualizar todos os projetos cadastrados na plataforma que possuam visibilidade ativa.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza projetos |
+| Atores | Professor, aluno e usuário externo |
+| Pré-condições | Devem haver projetos com visibilidade ativa |
+| Pós-condições | Todos os projetos aparecerão |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> |
+| Fluxo de exceção |  |
 ##### 4.2.1.25. UC25 - Filtrar projeto
 
-Essa funcionalidade permite ao professor, aluno e usuário externo filtrar dentre os projetos cadastrados na plataforma que possuam visibilidade ativa.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza projetos |
+| Atores | Professor, aluno e usuário externo |
+| Pré-condições | O projeto deve possuir visibilidade ativa e estar finalizado |
+| Pós-condições | Projeto pesquisado se apresentará na tela |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. O usuário deve preencher campo com o nome do projeto e clicar em "pesquisar" |
+| Fluxo de exceção |  |
 ##### 4.2.1.26. UC26 - Cadastrar entrega
 
-Essa funcionalidade permite ao professor cadastrar entregas nas disciplinas e turmas que ele se relaciona no sistema.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastra entrega |
+| Atores | Professor |
+| Pré-condições | Usuário deve realizar login |
+| Pós-condições | A disciplina e turmas associadas devem possuir a entrega cadastrada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve entrar na disciplina e clicar em "entregas" <br> 6. Usuário deve clicar em "Nova" <br> 7. Usuário deve selecionar as turmas na qual essas entregas se aplicam |  |
+| Fluxo de exceção |  |
+
 ##### 4.2.1.27. UC27 - Editar entrega
 
-Essa funcionalidade permite ao professor editar entregas nas disciplinas e turmas que ele se relaciona no sistema.
+| | |
+| -- | -- |
+| Descrição | Usuário edita entrega |
+| Atores | Professor |
+| Pré-condições | Usuário deve estar logado |
+| Pós-condições | A entrega associada deve ser editada para as turmas selecionadas |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve entrar na disciplina e clicar em "entregas" <br> 6. Usuário deve clicar em "Editar" <br> 7. Usuário deve selecionar as turmas na qual a edição se aplica |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.28. UC28 - Apagar entrega 
 
-Essa funcionalidade permite ao professor apagar entregas nas disciplinas e turmas que ele se relaciona no sistema que não possuam entregáveis relacionados.
+| | |
+| -- | -- |
+| Descrição | Usuário apaga entrega |
+| Atores | Professor |
+| Pré-condições |  1. Usuário deve realizar login no sistema <br> 2.A entrega não deve possuir entregáveis associados |
+| Pós-condições | A entrega apagada deve deixar de existir no sistema |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" <br> 5. Usuário deve entrar na disciplina e clicar em "entregas" <br> 6. Usuário deve clicar em "Apagar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.29. UC29 - Visualizar entregas
 
-Essa funcionalidade permite ao professor e ao aluno visualizar as entregas disponíveis nas disciplinas e turmas que ele se relaciona no sistema.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza entregas |
+| Atores | Professor e aluno |
+| Pré-condições | Usuário deve realizar login no sistema |
+| Pós-condições | O usuário deve visualizara as informações da entrega |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Disciplinas" ou "Turmas" <br> 5. Usuário deve entrar na disciplina e clicar em "entregas" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.30. UC30 - Cadastrar tema
 
-Essa funcionalidade permite ao professor cadastrar os temas disponíveis para os projetos a serem desenvolvidos.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastra tema |
+| Atores | Professor |
+| Pré-condições | Usuário deve realizar login no sistema |
+| Pós-condições | O tema deve estar disponível para utilizar no cadastro do projeto |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Temas" <br> 5. Usuário deve clicar em "Novo" <br> 6. Usuário deve adicionar as informações e clicar em "salvar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.31. UC31 - Editar tema
 
-Essa funcionalidade permite ao professor editar os temas disponíveis para os projetos a serem desenvolvidos.
+| | |
+| -- | -- |
+| Descrição | Usuário edita tema |
+| Atores | Professor |
+| Pré-condições | Usuário deve realizar login no sistema |
+| Pós-condições | O tema deve estar com as novas informações |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Temas" <br> 5. Usuário deve clicar em "Editar" <br> 6. Usuário deve modificar as informações e clicar em "salvar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.32. UC32 - Apagar tema
 
-Essa funcionalidade permite ao professor apagar os temas disponíveis para os projetos a serem desenvolvidos.
-##### 4.2.1.33. UC33 - Visualizar temas
+| | |
+| -- | -- |
+| Descrição | Usuário apaga tema |
+| Atores | Professor |
+| Pré-condições | 1. Usuário deve realizar login no sistema <br> 2. O tema não deve ter sido utilizado em nenhum projeto |
+| Pós-condições | O tema deve deixar de existir no sistema |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Temas" <br> 5. Usuário deve clicar em "Apagar" |  |
+| Fluxo de exceção |  |
+##### 4.2.1.33. UC33 - Visualizar tema
 
-Essa funcionalidade permite ao professor e ao aluno visualizarem os temas disponíveis para os projetos a serem desenvolvidos.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza tema |
+| Atores | Aluno e professor |
+| Pré-condições | Usuário deve realizar login no sistema |
+| Pós-condições | As informações do tema deve ser apresentado |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Temas" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.34. UC34 - Visualizar alertas
 
-Essa funcionalidade permite ao aluno visualizar os alertas de entregas próximas que estejam relacionadas às turmas em que ele está cadastrado.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza alertas de entregas |
+| Atores | Aluno  |
+| Pré-condições | Usuário deve realizar login no sistema |
+| Pós-condições | Os alertas de entregas com prazo próximo devem ser apresentadas |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de "Calendário" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.35. UC35 - Personalizar Projetos
 
-Essa funcionalidade permite ao professor modificar configurações de visualização e entregas dos projetos.
+| | |
+| -- | -- |
+| Descrição | Usuário modifica configurações de projetos |
+| Atores | Professor  |
+| Pré-condições | Usuário deve realizar login no sistema |
+| Pós-condições | Os projetos devem apresentar comportamentos conforme a personalização realizada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página da disciplina que deseja configurar <br> 5. Usuário deve clicar em "configuração" <br> 6. Usuário deve selecionar as opções de visualização desejadas e clicar em "salvar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.36. UC36 - Cadastrar grupos 
 
-Essa funcionalidade permite ao professor realizar o cadastro de grupos nas turmas.
+| | |
+| -- | -- |
+| Descrição | Usuário cadastra grupos |
+| Atores | Professor  |
+| Pré-condições | Usuário deve realizar login no sistema. |
+| Pós-condições | Os grupos devem constar na plataforma. |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turmas" <br> 5. Usuário deve selecionar a turma e clicar em "grupos" <br> 6. Usuário deve clicar em "novo"  preencher as informações e clicar em "salvar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.37. UC37 - Criar entregável
 
-Essa funcionalidade permite ao aluno realizar entregas conforme a necessidade das disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário realiza entrega |
+| Atores | Professor  |
+| Pré-condições | 1. Usuário deve realizar login no sistema. <br> 2. A entrega deve estar ativa |
+| Pós-condições | O entregável deve constar na entrega |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turmas" <br> 5. Usuário deve selecionar a turma e clicar em "Entregas" ou "Calendário" <br> 6. Usuário deve selecionar a entrega <br> 7. Usuário deve anexar o entregável e clicar em "enviar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.38. UC38 - Editar entregável
 
-Essa funcionalidade permite ao aluno editar entregas realizadas conforme a necessidade das disciplinas.
+| | |
+| -- | -- |
+| Descrição | Usuário edita entrega realizada |
+| Atores | Professor  |
+| Pré-condições | 1. Usuário deve realizar login no sistema. <br> 2. A entrega deve ter sido realizada |
+| Pós-condições | O entregável deve ser atualizado na entrega |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turmas" <br> 5. Usuário deve selecionar a turma e clicar em "Entregas" ou "Calendário" <br> 6. Usuário deve selecionar a entrega <br> 7. Usuário deve remover o entregável e clicar em "salvar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.39. UC39 - Definir participantes da entrega
 
-Essa funcionalidade permite ao aluno selecionar as pessoas que de fato participaram da entrega realizada.
+| | |
+| -- | -- |
+| Descrição | Usuário define participantes de uma entrega realizada |
+| Atores | Aluno  |
+| Pré-condições | 1. Usuário deve realizar login no sistema. <br> 2. O usuário que realiza a entrega deve estar em um grupo |
+| Pós-condições | Os participantes devem estar associados à entrega |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turmas" <br> 5. Usuário deve selecionar a turma e clicar em "Entregas" ou "Calendário" <br> 6. Usuário deve selecionar a entrega <br> 7. Usuário deve selecionar os participantes da entrega e clicar em "salvar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.40. UC40 - Visualizar histórico de grupo
 
-Essa funcionalidade permite ao aluno e professor visualizar o histórico de um grupo.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza histórico dos seus grupos |
+| Atores | Aluno e professor|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições |  |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turmas" <br> 5. Usuário deve selecionar a turma e clicar em "Grupos" <br> 6. Usuário deve selecionar o grupo |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.41. UC41- Visualizar calendário de entregas
 
-Essa funcionalidade permite ao aluno e ao professor visualizar as entregas programadas em uma turma.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza calendário de entregas |
+| Atores | Aluno e professor |
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | O calendário de entregas é apresentado com a data das entregas próximas |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Calendário" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.42. UC42- Avaliar disciplina
 
-Essa funcionalidade permite ao aluno avaliar a disciplina ao final do semestre a fim de indicar ao professor a satisfação sobre o seu andamento.
+| | |
+| -- | -- |
+| Descrição | Usuário avalia disciplina |
+| Atores | Aluno |
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | A disciplina recebe nova avaliação |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turma" <br> 5. Usuário deve selecionar "Avaliar" <br> 6. Usuário preenche informações e clica em "enviar" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.43. UC43- Visualizar avaliação de disciplina
 
-Essa funcionalidade permite ao aluno e ao professor visualizar a avaliação cadastrada na disciplina.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza avaliação de disciplina |
+| Atores | Aluno e professor|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | A avaliação na turma é apresentada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turma" <br> 5. Usuário deve selecionar "Notas" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.44. UC44 - Não existe
 
 ***VERIFICAAAAR***
 ##### 4.2.1.45. UC45- Visualizar avaliação de entregável
 
-Essa funcionalidade permite ao aluno e ao professor visualizar a avaliação do entregável de uma entrega.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza avaliação de entregável |
+| Atores | Aluno e professor|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | A avaliação do entregável é apresentada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Entregas" <br> 5. Usuário deve selecionar a entrega |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.46. UC46- Atribuir feedback a alunos
 
-Essa funcionalidade permite ao professor fornecer feedback do desempenho de um aluno nas entregas.
+| | |
+| -- | -- |
+| Descrição | Usuário atribui feedback à aluno |
+| Atores | Professor|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | Aluno recebe novo feedback |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turma" <br> 5. Usuário clica em "Entregas" <br> 6. Usuário seleciona entrega e preenche feedback de cada aluno |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.47. UC47- Visualizar nota
 
-Essa funcionalidade permite ao aluno visualizar a nota recebida ao final da disciplina.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza nota final da disciplina |
+| Atores | Aluno|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | Usuário visualiza nota recebida na turma |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turma" <br> 5. Usuário clica em "Notas" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.48. UC48- Visualizar feedback
 
-Essa funcionalidade permite ao aluno visualizar o feedback recebido sobre as entregas realizadas ao longo da disciplina.
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza feedback de entregas |
+| Atores | Aluno|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | Usuário visualiza lista de feedbacks por entregas |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Entregas" <br> 5. Usuário clica em "Feedbacks" |  |
+| Fluxo de exceção |  |
 ##### 4.2.1.49. UC49- Visualizar contribuição
 
-Essa funcionalidade permite ao professor visualizar a contribuição dos alunos nas entregas da turma.
-
+| | |
+| -- | -- |
+| Descrição | Usuário visualiza contribuições |
+| Atores | Professor|
+| Pré-condições | 1. Usuário deve realizar login no sistema. |
+| Pós-condições | Usuário visualiza lista de contribuições da pessoa selecionada |
+| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turmas" <br> 5. Usuário clica em "alunos" <br> 6. Usuário deve selecionar o aluno |  |
+| Fluxo de exceção |  |
 ### 5. Visão Lógica
 
 A visão lógica pode ser considerada abstração ou simplificação dos modelos criados, ressaltando característcas importantes do projeto. É utilizado para fornecer uma base para compreender a estrutura e a organização do sistema. No subtópico seguinte será apresentado o diagrama de pacotes.
@@ -293,3 +624,4 @@ A plataforma AlUnB deve ser compatível com os principais navegadores, chrome, f
 | --------- | ---------- | ---------- |
 | 09/02/2022 | Adrianne | Primeira versão do documento, tópico 1 |
 | 13/02/2022 | Adrianne e Lucas | Tópicos 2, 3,5, 6, 7, 8 e primeira versão do 4 |
+| 13/02/2022 | Adrianne | Refatoração e melhor descrição dos casos de uso. |
