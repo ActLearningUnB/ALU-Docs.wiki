@@ -1,12 +1,12 @@
 A partir da baseline de requisitos disponível no documento <https://github.com/ActLearningUnB/ALU-Docs/wiki/Baseline-de-Requisitos> foi desenvolvido o backlog de produto, dividido em épicos, features, histórias de usuário, descrição e priorização. 
 
-A seguir, o backlog definido para o projeto: 
+A seguir, o backlog definido para o projeto. Sua versão XLS pode ser encontrada no [[https://docs.google.com/spreadsheets/d/1kc7z19U20Cmbx5Z7z2hcHRoLEOSyxIMBSHeBFIVPuaY/edit?usp=sharing][drive]]: 
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/backlog-0.jpg]]
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/backlog-1.jpg]]
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/backlog-2.jpg]]
 
-## Histórico de versão
+# Histórico de versão
 | Data | Autor | Alteração |
 | --------- | ---------- | ---------- |
 | 15/03/2021 | Adrianne | Primeira versão |
