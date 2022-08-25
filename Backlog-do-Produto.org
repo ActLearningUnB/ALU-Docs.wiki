@@ -1,0 +1,17 @@
+A partir da baseline de requisitos disponível no documento <https://github.com/ActLearningUnB/ALU-Docs/wiki/Baseline-de-Requisitos> foi desenvolvido o backlog de produto, dividido em épicos, features, histórias de usuário, descrição e priorização. 
+
+A seguir, o backlog definido para o projeto: 
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/backlog-0.jpg]]
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/backlog-1.jpg]]
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/backlog-2.jpg]]
+
+## Histórico de versão
+| Data | Autor | Alteração |
+| --------- | ---------- | ---------- |
+| 15/03/2021 | Adrianne | Primeira versão |
+| 23/03/2021 | Lucas | Divisão dos épicos |
+| 26/04/2021 | Adrianne | Ajuste de épicos de acordo com os módulos e descrição de histórias de usuário |
+| 08/09/2021 | Adrianne e Lucas | Adição de histórias e priorização |
+| 22/02/2022 | Lucas | Adição de histórias |
+| 20/03/2022 | Adrianne e Lucas | Revisão |
