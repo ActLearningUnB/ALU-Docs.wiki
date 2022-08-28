@@ -87,23 +87,35 @@ Além do mais, será possível que ele cadastre uma nova entrega, seja para a di
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-cadastrar-entrega-5.png]]
 
-
+A página da turma terá um botão para adição de um módulo, tarefas ou material de apoio,  conforme mostrado abaixo,
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-disciplina-6.png]]
 
+Para que o professor possa visualizar todas as avaliações feitas pelos alunos a respeito de uma disciplina, ele terá uma página específica com essas informações.
+
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-avalia%C3%A7%C3%B5es-disciplina-7.png]]
 
-[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-turma-disciplina-8.png]]
+Assim como o aluno, o professor terá acesso à um calendário com todas as informações sobre as entregas das disciplinas que ele ministra. 
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-calendario-9.png]]
 
+A fim de realizar a avalição das tarefas fornecendo notas e feedbacks a plataforma apresentará a seguinte página com as entregas pendentes de avaliações individuais e em grupo, com um link para o que foi entregue.
+
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-avalia-atividade-10.png]]
+
+Ao escolher pelo cadastro de material o professor terá acesso à um campo de descrição, anexo e data.
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-cadastra-material-%2011.png]]
 
+No caso de entregas realizadas em grupo, a tela a ser vista conterá essas informações, com as participações de cada membro do grupo e os feedbacks fornecidos pelo professor.
+
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-entrega-atividade-grupo-12.png]]
 
+Além do cadastro do módulo, o professor poderá visualizar os dados de um módulo conforme página a seguir. 
+
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-cadastra-m%C3%B3dulo-13.png]]
+
+É preciso salientar que ao longo do desenvolvimento, aspectos de usabilidade foram modificados, configurando esse protótipo como um protótipo de média fidelidade, contando com alguns componentes mais genéricos conforme apresentado.
 
 
 | Data | Autor | Alteração |
