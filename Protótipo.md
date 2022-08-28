@@ -71,15 +71,23 @@ Ao entrar em uma disciplina o professor poderá visualizar todas as turmas daque
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-turmas-1.png]]
 
-Além disso, o professor, ao acessar a edição da disciplina o professor terá acesso à edição 
+Além disso, o professor, ao acessar a edição da disciplina o professor terá acesso à edição, inclusive do template inicialmente configurado.
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-editar-disciplina-3.png]]
 
+O professor poderá, por consequência, visualizar os detalhes de uma disciplina.
+
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-disciplina%20-%20detalhes.png]]
+
+Caso o professor acesse a página de entregas, a partir de uma disciplina, ele poderá visualizar a lista de todas as entregas desta.
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-disciplina%20-%20entregas-4.png]]
 
+Além do mais, será possível que ele cadastre uma nova entrega, seja para a disciplina (aplicável em todas as turmas) ou diretamente para uma turma específica.
+
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-cadastrar-entrega-5.png]]
+
+
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/professor-disciplina-6.png]]
 
