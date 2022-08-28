@@ -15,6 +15,40 @@ Acessando o link de projetos, o usuário, mesmo sem login é enviado à página 
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/Minhas%20Turmas-aluno-0.png]]
 
-Ao selecionar uma turma em que está inscrito, o alunno é levado pra página interna da turma. 
+Ao selecionar uma turma em que está inscrito, o aluno é levado para a página interna da turma. 
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/minha%20turna%20x-aluno-1.png]]
+
+Ao clicar em "entregas", o aluno é levado para uma página com todas as entregas da turma
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/minha_turma%20x-aluno-2.png]]
+
+Ao entrar em uma entrega através de qualquer link, o aluno terá acesso à seguinte página: 
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/minha_turma%20x-aluno-3.png]]
+
+Ao acessar um feedback de entrega, a página vista será a seguinte:
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/minha_turma%20x-aluno-4-feedback-entrega.png]]
+
+Ao pesquisar uma turma no campo de pesquisa, será apresentado um resultado conforme a tela abaixo: 
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/aluno-busca%20de%20turmas.png]]
+
+Ao clicar clicar para se inscrever numa turma, será aberto um popup para inserção de senha: 
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/inscricao-turma.png]]
+
+A página de avaliação de disciplinas, terá a seguinte estrutura: 
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/aluno-avalia-diciplina.png]]
+
+Ao acessar o calendário, o aluno tem acesso à uma agenda de entregas, conforme a página abaixo:
+
+[[https://github.com/ActLearningUnB/ALU-Docs/blob/master/auno-calendario-entregas.png]]
+
+# Histórico 
+
+
+
+
