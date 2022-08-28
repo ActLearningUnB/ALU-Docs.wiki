@@ -47,8 +47,13 @@ Ao acessar o calendário, o aluno tem acesso à uma agenda de entregas, conforme
 
 [[https://github.com/ActLearningUnB/ALU-Docs/blob/master/auno-calendario-entregas.png]]
 
-# Histórico 
-
+| Data | Autor | Alteração |
+| --------- | ---------- | ---------- |
+| 15/03/2021 | Lucas | Primeira versão fluxo aluno |
+| 22/03/2021 | Adrianne e Lucas | Revisão do fluxo |
+| 24/04/2021 | Adrianne e Lucas | Primeira versão fluxo professor |
+| 05/09/2021 | Lucas | Adição do fluxo do usuário externo |
+| 22/02/2022 | Adrianne e Lucas | Revisão fluxo professor e usuário externo |
 
 
 
