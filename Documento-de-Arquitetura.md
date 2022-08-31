@@ -136,26 +136,7 @@ Atores que única e exclusivamente visualiza e avaliar projetos desenvolvidos na
 | Pós-condições | Usuário deve ter acesso às funcionalidades conforme o seu perfil na plataforma. |
 | Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" |
 | Fluxo de exceção | |
-##### 4.2.1.6. UC06 - Bloquear usuário
 
-| | |
-| -- | -- |
-| Descrição | Usuário realiza bloqueio de outro usuário na plataforma. |
-| Atores | Administrador |
-| Pré-condições | 1. Usuário deve realizar login na plataforma <br> 2. Usuário deve possuir exclusivamente perfil de administrador |
-| Pós-condições | Usuário bloqueado não deve conseguir mais realizar nenhum login na plataforma |
-| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de usuários <br> 5. Usuário deve pesquisar usuário a ser bloqueado <br> 6. Usuário deve clicar em "bloquear"  |
-| Fluxo de exceção | |
-##### 4.2.1.7. UC07 - Visualizar usuários
-
-| | |
-| -- | -- |
-| Descrição | Usuário visualiza usuários da plataforma. |
-| Atores | Administrador |
-| Pré-condições | 1. Usuário deve realizar login na plataforma <br> 2. Usuário deve possuir exclusivamente perfil de administrador |
-| Pós-condições | Devem ser mostrados todos os usuários do sistema |
-| Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página de usuários  |
-| Fluxo de exceção | |
 ##### 4.2.1.8. UC08 - Cadastrar Disciplina
 
 | | |
@@ -625,3 +606,4 @@ A plataforma AlUnB deve ser compatível com os principais navegadores, chrome, f
 | 09/02/2022 | Adrianne | Primeira versão do documento, tópico 1 |
 | 13/02/2022 | Adrianne e Lucas | Tópicos 2, 3,5, 6, 7, 8 e primeira versão do 4 |
 | 13/02/2022 | Adrianne | Refatoração e melhor descrição dos casos de uso. |
+| 31/08/2022 | Adrianne | Removendo casos de uso não aplicáveis. |
