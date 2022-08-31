@@ -491,9 +491,7 @@ Atores que única e exclusivamente visualiza e avaliar projetos desenvolvidos na
 | Pós-condições | A avaliação na turma é apresentada |
 | Fluxo principal | 1. Usuário acessa página inicial da plataforma <br> 2. Usuário digita login e senha <br> 3. Usuário clica em "Entrar" <br> 4. Usuário deve acessar página "Turma" <br> 5. Usuário deve selecionar "Notas" |  |
 | Fluxo de exceção |  |
-##### 4.2.1.44. UC44 - Não existe
 
-***VERIFICAAAAR***
 ##### 4.2.1.45. UC45- Visualizar avaliação de entregável
 
 | | |
