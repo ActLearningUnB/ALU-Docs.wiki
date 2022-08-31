@@ -81,7 +81,7 @@ Ator que realiza e acompanha as entregas dos projetos dos quais participa, consu
 Atores que única e exclusivamente visualiza e avaliar projetos desenvolvidos na universidade. 
 #### 4.2. Diagrama de Casos de Uso
 
-![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDeCasosUso.jpg)
+![](https://github.com/ActLearningUnB/ALU-Docs/blob/master/diagramaDeCasosUso.png)
 #### 4.2.1 Descrição dos Casos de Uso
 
 ##### 4.2.1.1. UC01 - Inscrever em turma
