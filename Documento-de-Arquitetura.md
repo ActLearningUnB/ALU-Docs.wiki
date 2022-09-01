@@ -548,12 +548,17 @@ A visão lógica pode ser considerada abstração ou simplificação dos modelos
 
 #### 5.1. Diagrama de Pacotes
 
-A seguir é expressa a estruturação básica representativa dos pacotes presentes na plataforma ALUnB. Nela são apresentados dois grandes pacotes, representando, respectivamente o frontend e o backend do projeto. Para o backend, seguindo o padrão proposto, com Models, Views (sendo intermediadas por serializers na comunicação com as models) e Templates (representadas pelo pacote urls do pacote API). E para o frontend, foram criados os pacotes Scenes, onde serão colocadas as telas da aplicação; Services, que serão responsáveis por gerenciar os endpoints utilizados; Imgs, onde serão armazenadas as imagens da plataforma; Globals, onde serão criados arquivos gerais, como estilos utilizados vários componentes e cenas diferentes; e Components, onde serão colocados os componentes reutilizados pelas cenas.
+A seguir é expressa a estruturação básica dos pacotes presentes na plataforma ALUnB. Nela são apresentados dois grandes pacotes, representando, respectivamente o frontend e o backend do projeto. Para o backend, seguindo o padrão proposto, com Models, Views (sendo intermediadas por serializers na comunicação com as models) e Templates (representadas pelo pacote urls do pacote API). E para o frontend, foram criados os pacotes Scenes, onde serão colocadas as telas da aplicação; Services, que serão responsáveis por gerenciar os endpoints utilizados; Imgs, onde serão armazenadas as imagens da plataforma; Globals, onde serão criados arquivos gerais, como estilos utilizados vários componentes e cenas diferentes; e Components, onde serão colocados os componentes reutilizados pelas cenas.
 
 A figura a seguir mostra a estrutura de pacotes do sistema:
 
 ![](https://raw.githubusercontent.com/ActLearningUnB/ALU-Docs/master/diagramaDePacotes.png)
 
+#### 5.1. Modelo Conceitual
+
+A fim de representar a lógica presente na organização dos dados no banco de dados foi elaborado um Diagrama Entidade Relacionamento. Este diagrama está explicitado abaixo. É preciso salientar que ele representa além do que foi desenvolvido no contexto da monografia, todo o modelo pensado para a aplicação final, incluindo funcionalidades mapeadas como evoluções futuras.
+
+![](https://github.com/ActLearningUnB/ALU-Docs/blob/master/diagrama_conceitual.png)
 
 ### 6. Visão do Processo
 
