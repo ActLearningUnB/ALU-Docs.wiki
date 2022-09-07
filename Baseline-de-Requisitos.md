@@ -14,7 +14,7 @@ Após o resultado de cada atividade de elicitação de requisitos foi feita a ju
 | 10 | Template de Projetos | Definição de um estilo padrão para os projetos |
 | 11 | Personalização de Projetos | A partir da criação do template padrão, será possível realizar alterações específicas para cada projeto | 
 | 12 | Associação de participantes aos projetos | Os participantes poderão ser divididos em grupo, pertencentes aos projetos |
-| 13 | Configuração do semestre | O professor irá definir configurações específicas do semestre vigente, como número de grupos, número máximo de componentes, se ele irá definir os temas ou serão livres, etc |
+| 13 | Configuração do semestre | O professor irá definir configurações específicas para o semestre vigente, como número de grupos, número máximo de componentes, se ele irá definir os temas ou serão livres, etc |
 | 14 | Inscrição na disciplina | Ao configurar a disciplina o professor irá fornecer uma chave de acesso por meio da qual o aluno poderá se inscrever |
 | 15 | Avaliação de disciplina | Os alunos poderão avaliar a disciplina após conclusão | 
 | 16 | Vinculação de entregas | As entregas são vinculadas ao grupo ou a um indivíduo | 
