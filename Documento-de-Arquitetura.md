@@ -610,5 +610,5 @@ A plataforma AlUnB deve ser compatível com os principais navegadores, chrome, f
 | 13/02/2022 | Adrianne e Lucas | Tópicos 2, 3,5, 6, 7, 8 e primeira versão do 4 |
 | 13/02/2022 | Adrianne | Refatoração e melhor descrição dos casos de uso. |
 | 31/08/2022 | Adrianne | Removendo casos de uso não aplicáveis. |
-| 31/08/2022 | Lucas | Atualizando diagrama de atividades. |
+| 31/08/2022 | Lucas | Atualizando diagrama de atividades e diagrama de pacotes. |
 | 31/08/2022 | Adrianne | Adiciona DER ao documento. |
