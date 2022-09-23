@@ -558,7 +558,7 @@ A figura a seguir mostra a estrutura de pacotes do sistema:
 
 A fim de representar a lógica presente na organização dos dados no banco de dados foi elaborado um Diagrama Entidade Relacionamento. Este diagrama está explicitado abaixo. É preciso salientar que ele representa além do que foi desenvolvido no contexto da monografia, todo o modelo pensado para a aplicação final, incluindo funcionalidades mapeadas como evoluções futuras.
 
-![](https://github.com/ActLearningUnB/ALU-Docs/blob/master/diagrama_conceitual.png)
+![diagrama_conceitual](https://user-images.githubusercontent.com/27078392/191883469-d947cfb7-52d4-4685-bdac-a8411e49e1cc.png)
 
 ### 6. Visão do Processo
 
