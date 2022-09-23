@@ -614,3 +614,4 @@ A plataforma AlUnB deve ser compatível com os principais navegadores, chrome, f
 | 31/08/2022 | Lucas | Atualizando diagrama de atividades. |
 | 31/08/2022 | Lucas | Atualizando diagrama de pacotes. |
 | 31/08/2022 | Adrianne | Adiciona DER ao documento. |
+| 31/08/2022 | Lucas | Atualiza DER. |
