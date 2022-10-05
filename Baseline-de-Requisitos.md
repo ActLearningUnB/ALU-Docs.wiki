@@ -3,11 +3,11 @@ Após o resultado de cada atividade de elicitação de requisitos foi feita a ju
 | # | Requisito | Observação |
 | :-: | ------ | ------ |
 | 1 | Autenticação de usuários | |
-| 2 | CRUD de Disciplinas | Fornecer informações da disciplina como senha de acesso, bibliografia, entre outros |
-| 3 | CRUD de Módulos | Criação, edição e deleção dos módulos das disciplinas |
-| 4 | CRUD de Projetos | Criação, edição e deleção dos projetos a serem desenvolvidos na disciplina no semestre vigente |
-| 5 | CRUD de Usuários | É preciso que existam 3 diferentes perfis: Usuário externo, professor e aluno |
-| 6 | CRUD entrega | No decorrer do projeto, podem ser definidas datas de entrega de versão específicas ou de certos artefatos para avaliação | 
+| 2 | Criação, edição, listagem e deleção de Disciplinas | Fornecer informações da disciplina como senha de acesso, bibliografia, entre outros |
+| 3 | Criação, edição, listagem e deleção de Módulos | Criação, edição e deleção dos módulos das disciplinas |
+| 4 | Criação, edição, listagem e deleção de Projetos | Criação, edição e deleção dos projetos a serem desenvolvidos na disciplina no semestre vigente |
+| 5 | Criação, edição, listagem e deleção de Usuários | É preciso que existam 3 diferentes perfis: Usuário externo, professor e aluno |
+| 6 | Criação, edição, listagem e deleção entrega | No decorrer do projeto, podem ser definidas datas de entrega de versão específicas ou de certos artefatos para avaliação | 
 | 7 | Cadastro, edição, visualização de temas | Os projetos a serem desenvolvidos devem possuir temas que serão definidos pelo professor e com a possibilidade de serem propostos pelos alunos |
 | 8 | Criação, visualização de alertas de entrega | Entregas dentro do projeto possuem datas, e para auxiliar os alunos, o sistema notifica a proximidade da data de entrega |
 | 9 | Upload de materiais | Upload de materiais de apoio, links úteis, cronogramas, planos de ensino, etc. | 
