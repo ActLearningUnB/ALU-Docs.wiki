@@ -12,6 +12,8 @@ De maneira geral, as técnicas e ferramentas utilizadas no processo de elicitaç
 * <a href="https://github.com/ActLearningUnB/ALU-Doc/wiki/Benchmark"> Benchmarking entre ferramentas </a>; 
 * <a href="https://github.com/ActLearningUnB/ALU-Doc/wiki/Rich-Pictures"> Rich Pictures </a>
 
+Vale salientar que, além das técnicas e ferramentas listadas acima, outras foram utilizadas, mas não foram formalmente documentadas, como por exemplo, brainstorm e introspecção.
+
 ## Histórico de versão
 | Data | Autor | Alteração |
 | --------- | ---------- | ---------- |
